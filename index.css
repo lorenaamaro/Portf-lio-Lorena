@@ -73,6 +73,10 @@ p {
     text-align: center;
     padding: 20px;
     margin-top: 40px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 12px;
 }
 
 .instagram h2 {
@@ -112,4 +116,14 @@ footer {
     padding: 18px;
     font-size: 14px;
     color: white;
+}
+
+.instagram p {
+    margin: 5px 0;
+    text-align: center;
+}
+
+.instagram-link {
+    display: inline-block;
+    margin-top: 8px;
 }
